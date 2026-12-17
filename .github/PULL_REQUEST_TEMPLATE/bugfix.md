@@ -1,3 +1,8 @@
+<!-- Keep the first 3 lines in this format when applicable; use "n/a" when there is no ticket or keyword. -->
+🔑 Keyword: ddmm-slug
+🎫 Ticket: ABC-123
+🔗 Related PRs: none
+
 ## Bug description
 
 <!-- What was wrong? What was the expected behavior? -->
@@ -6,32 +11,30 @@
 
 <!-- Why did it happen? -->
 
-## Ticket
-
-<!-- Ticket ID or link. -->
-
 ## Fix summary
 
-<!-- What does this PR change to fix the bug? -->
-
 -
 
-## How to reproduce & verify
+## Screenshots / Before–After
 
-<!-- Steps to reproduce the bug before the fix, and to verify it after. -->
+<!-- For UI fixes: before/after screenshots (light and dark; do not rely on color alone). Remove this section otherwise. -->
 
-1.
+## Impact & side effects
 
-## Regression tests
+<!-- Replace "none" only where it applies. -->
 
-<!-- Which test(s) now cover this bug? If none, explain why. -->
+- Side effects / related areas: none
+- Deploy order or dependencies: none
+- Out of scope: none
 
--
+## Verification & human checks
+
+- Regression tests:
+- Verified before PR:
+- Remaining human checks (staging, e2e, design, roles): none
 
 ## Checklist
 
-- [ ] The root cause is understood and addressed (not only the symptom)
-- [ ] Regression test added, or the reason is explained above
-- [ ] No unrelated changes included
-- [ ] No secrets, credentials or personal data added
-- [ ] CI checks pass
+- [ ] Root cause addressed (not only the symptom)
+- [ ] One topic only, no unrelated changes
+- [ ] No secrets, credentials, or personal data added
