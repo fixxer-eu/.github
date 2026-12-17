@@ -7,11 +7,11 @@
 
 ## Vulnerability
 
-<!-- CVE / GHSA link, severity, and the Slack thread in #improve-security-not-bureaucracy. -->
+<!-- CVE / GHSA link, severity, and a link to the internal security discussion. -->
 
 - Advisory:
 - Severity:
-- Slack thread:
+- Internal discussion:
 
 ## Exposure
 
