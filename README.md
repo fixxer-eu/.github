@@ -14,6 +14,7 @@ GitHub automatically uses the files in this repository for every repository in t
 | Hotfix | Urgent production fix | Add `?template=hotfix.md` to the PR compare URL |
 | Alignment | Aligning existing code with a rule or standard | Add `?template=alignment.md` to the PR compare URL |
 | Architecture | Creating or updating an architecture rule or ADR | Add `?template=architecture.md` to the PR compare URL |
+| Security | Security vulnerability fix (CVE/GHSA) | Add `?template=security.md` to the PR compare URL |
 
 Example compare URL:
 
@@ -43,5 +44,6 @@ https://github.com/<org>/<repo>/compare/<base>...<branch>?expand=1&template=bugf
     ├── architecture.md
     ├── bugfix.md
     ├── chore.md
-    └── hotfix.md
+    ├── hotfix.md
+    └── security.md
 ```
