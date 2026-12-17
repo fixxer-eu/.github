@@ -1,4 +1,4 @@
-<!-- Author / bot banner (optional): paste it here, or delete this line. -->
+<!-- Author / bot banner (required): paste your banner here. -->
 
 - 🔑 Keyword: <!-- ticket keyword, e.g. ddmm-slug, or n/a -->
 - 🎫 Ticket: <!-- issue ID / link, e.g. ABC-123, or n/a -->

@@ -24,22 +24,22 @@ https://github.com/<org>/<repo>/compare/<base>...<branch>?expand=1&template=bugf
 
 ### Header & title conventions
 
-- Every template starts with the same header: an optional author / bot banner on the first line, then 3 bullet points (`- 🔑 Keyword:`, `- 🎫 Ticket:`, `- 🔗 Related PRs:`). Keep the bullets in that exact format so automated checks can parse them. Use `n/a` when there is no ticket or keyword.
+- Every template starts with the same header: a required author / bot banner on line 1, then 3 bullet points (`- 🔑 Keyword:`, `- 🎫 Ticket:`, `- 🔗 Related PRs:`). Keep the bullets in that exact format so automated checks can parse them. Use `n/a` when there is no ticket or keyword.
 
   ```markdown
-  <!-- Author / bot banner (optional): paste it here, or delete this line. -->
+  <!-- Author / bot banner (required): paste your banner here. -->
 
   - 🔑 Keyword: ddmm-slug
   - 🎫 Ticket: ABC-123
   - 🔗 Related PRs: org/repo#456
   ```
 
-- The banner is optional and shows at a glance who (person or bot) worked on the PR. Use a public image or plain text only.
+- The banner on line 1 is required on every PR: it shows at a glance who (person or bot) worked on it. Use a public image or plain text only.
 - Keep the ticket ID in the PR title (e.g. `feat(ABC-123): short summary`) so squash-merge commits remain linked to release tooling.
 
 ### Notes
 
-- Templates are **optional**. They only prefill the PR description; any part can be edited or removed, and nothing is enforced here.
+- Templates only prefill the PR description; any section can be edited or removed, except the author / bot banner on line 1, which is required on every PR.
 - A repository that has its own PR template (in `.github/`, `docs/` or its root) uses its own instead of these.
 - PRs opened via CLI/API are not pre-filled: copy the matching template into the body.
 - This repository is **public**: never add confidential or internal information here.
