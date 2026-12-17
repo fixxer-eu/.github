@@ -1,7 +1,8 @@
-<!-- Keep the first 3 lines in this format when applicable; use "n/a" when there is no ticket or keyword. -->
-🔑 Keyword: ddmm-slug
-🎫 Ticket: ABC-123
-🔗 Related PRs: none
+<!-- Author / bot banner (optional): paste it here, or delete this line. -->
+
+- 🔑 Keyword: <!-- ticket keyword, e.g. ddmm-slug, or n/a -->
+- 🎫 Ticket: <!-- issue ID / link, e.g. ABC-123, or n/a -->
+- 🔗 Related PRs: <!-- #123, org/repo#456, or n/a -->
 
 ## Summary
 

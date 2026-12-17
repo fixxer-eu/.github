@@ -24,7 +24,17 @@ https://github.com/<org>/<repo>/compare/<base>...<branch>?expand=1&template=bugf
 
 ### Header & title conventions
 
-- Keep the first 3 lines (`🔑 Keyword`, `🎫 Ticket`, `🔗 Related PRs`) in that exact format so automated checks can parse them. Use `n/a` when there is no ticket or keyword.
+- Every template starts with the same header: an optional author / bot banner on the first line, then 3 bullet points (`- 🔑 Keyword:`, `- 🎫 Ticket:`, `- 🔗 Related PRs:`). Keep the bullets in that exact format so automated checks can parse them. Use `n/a` when there is no ticket or keyword.
+
+  ```markdown
+  <!-- Author / bot banner (optional): paste it here, or delete this line. -->
+
+  - 🔑 Keyword: ddmm-slug
+  - 🎫 Ticket: ABC-123
+  - 🔗 Related PRs: org/repo#456
+  ```
+
+- The banner is optional and shows at a glance who (person or bot) worked on the PR. Use a public image or plain text only.
 - Keep the ticket ID in the PR title (e.g. `feat(ABC-123): short summary`) so squash-merge commits remain linked to release tooling.
 
 ### Notes
